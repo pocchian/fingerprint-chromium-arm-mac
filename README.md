@@ -1,7 +1,9 @@
 # fingerprint-chromium-arm-mac
 
-First release: macOS arm64 fork of ungoogled-chromium (152.0.7977.82) with fingerprint-spoofing patches, based on
-[adryfish/fingerprint-chromium](https://github.com/adryfish/fingerprint-chromium) patches.
+macOS arm64 build of ungoogled-chromium (158.0.8127.88) with fingerprint-spoofing patches, based on
+[adryfish/fingerprint-chromium](https://github.com/adryfish/fingerprint-chromium).
+
+Each release carries the patches, build arguments and licence notices in `source-<version>.tar.gz`.
 
 ## Install
 
